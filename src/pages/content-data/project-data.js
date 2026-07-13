@@ -10,7 +10,7 @@ const projectData = [
     img: ultimateStageDataImg,
     name: 'Ultimate Stage Data',
     description:
-      'A web application serving stage-dependent statistics from Smash Ultimate tournaments. The server has processed over 6 million matches from <a class="project-card--link" href="https://developer.start.gg/docs/intro/">start.gg\'s API</a> for its database, and the dataset is updated weekly.',
+      'A web application serving stage-dependent statistics from Smash Ultimate tournaments. The server has processed over 7 million matches from <a class="project-card--link" href="https://developer.start.gg/docs/intro/">start.gg\'s API</a> for its database, and the dataset is updated weekly.',
     demoLink: 'https://ultimatestagedata.com/',
     sourceLink: 'https://github.com/Corncycle/ultimate-stage-data-server',
   },
@@ -42,8 +42,9 @@ const projectData = [
     img: coquestImage,
     name: 'Cohost Posts',
     description:
-      'Cohost is a (now defunct) social media platform that allowed users to create posts with HTML markup and inline CSS. However, many tags and styles were forbidden, including <span class="monospace">input</span>. Have you ever wondered what can be created using only the tags <span class="monospace">div</span>, <a class="project-card--link" href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"><span class="monospace">summary</span> and <span class="monospace">details</span></a>, and inline CSS?',
-    demoLink: 'https://cohost.org/Corncycle/post/362844-div-style-line-hei',
+      'Cohost was a (now defunct) social media platform that allowed users to create posts with HTML markup and inline CSS. However, many tags and styles were forbidden, including <span class="monospace">input</span>. Have you ever wondered what can be created using only the tags <span class="monospace">div</span>, <a class="project-card--link" href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"><span class="monospace">summary</span> and <span class="monospace">details</span></a>, inline CSS, and no Javascript?',
+    demoLink:
+      'https://corncycle.github.io/corncycle-cohost-dl/Corncycle/post/362844-div-style-line-hei.html',
     sourceLink: 'https://github.com/Corncycle/chosts',
   },
   {
