@@ -35,7 +35,7 @@ export default function Home() {
           <span className="orangered-text">{' Caleb Stromberg'}</span>
         </p>
         <p className="p break-after">
-          I'm a software developer with an MS Mathematics based in Western
+          I'm a software developer with an MS Mathematics based in western
           Washington currently employed as a full-stack engineer. Most work I've
           done has been focused on backend engineering.
         </p>
