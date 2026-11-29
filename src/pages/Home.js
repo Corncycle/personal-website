@@ -35,20 +35,16 @@ export default function Home() {
           <span className="orangered-text">{' Caleb Stromberg'}</span>
         </p>
         <p className="p break-after">
-          I'm a full stack software developer with an MS Mathematics based in
-          Western Washington currently looking for work. At my most recent web
-          development job I primarily worked on a Java backend and React
-          frontend with Typescript.
+          I'm a software developer with an MS Mathematics based in Western
+          Washington currently employed as a full-stack engineer. Most work I've
+          done has been focused on backend engineering.
         </p>
         <p className="p break-after">
-          Although my industry experience is in web development, I'm also
-          interested in graphics programming and game development. I've been
-          exploring graphics programming with{' '}
-          <a className="project-card--link" href="https://threejs.org/">
-            three.js
-          </a>{' '}
-          and OpenGL, and am continuing learning more about the field on my own
-          as I look for jobs.
+          Although my professional experience is in web development, I'm also
+          interested in graphics programming and technical art. When I have the
+          time, I've been exploring graphics programming with three.js and
+          OpenGL, as well as node-based shader editing and skeletal mesh
+          animation in Blender.
         </p>
         <p className="p break-after">
           When I'm not programming, I'm probably playing competitive fighting
